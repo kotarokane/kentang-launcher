@@ -14,27 +14,34 @@ You need Windows and [Roblox](https://www.roblox.com/download) already installed
 
 ### With the terminal
 
-Open **PowerShell**, paste these two lines, and press Enter:
+Works in Command Prompt and PowerShell. Run these one at a time.
 
-```powershell
-curl.exe -fL --retry 5 -o "$env:TEMP\KentangLauncher-Setup.exe" https://github.com/kotarokane/kentang-launcher/releases/latest/download/KentangLauncher-Setup.exe
-& "$env:TEMP\KentangLauncher-Setup.exe"
-```
+1. Download the installer:
 
-The first line downloads the installer and the second one opens it. Click **Pasang** (Install) to finish.
+   ```
+   curl.exe -fLO --retry 5 https://github.com/kotarokane/kentang-launcher/releases/latest/download/KentangLauncher-Setup.exe
+   ```
+
+2. Open it, then click **Pasang** (Install):
+
+   ```
+   .\KentangLauncher-Setup.exe
+   ```
 
 ### Without the terminal
 
 1. Download `KentangLauncher-Setup.exe` from the link above.
 2. Open it and click **Pasang** (Install).
 
-Windows may show a warning because the program is not digitally signed. You can compare the file with the SHA-256 code on the [release page](https://github.com/kotarokane/kentang-launcher/releases/latest):
+### Check the file (optional)
 
-```powershell
-Get-FileHash "$env:TEMP\KentangLauncher-Setup.exe"
+Windows may show a warning because the program is not digitally signed. To check that you have the original file, run this in the folder where you downloaded it:
+
+```
+certutil -hashfile KentangLauncher-Setup.exe SHA256
 ```
 
-If you downloaded it with your browser, use the path of that file instead.
+The code must match the SHA-256 code on the [release page](https://github.com/kotarokane/kentang-launcher/releases/latest).
 
 ## Features
 
