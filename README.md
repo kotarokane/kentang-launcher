@@ -1,10 +1,12 @@
 # Kentang Launcher
 
-A lightweight Roblox launcher for Windows. It opens your games, lets you pick how heavy the graphics are, and shows how good your connection is while you play.
+A lightweight Roblox launcher for Windows and low-end PCs. It opens your games, lets you pick how heavy the graphics are, and shows how good your connection is while you play.
 
 "Kentang" is Indonesian for "potato", as in potato PC. The launcher itself is in Indonesian.
 
 **[Download the latest version](https://github.com/kotarokane/kentang-launcher/releases/latest/download/KentangLauncher-Setup.exe)**
+
+![The page to browse and search Roblox games](images/games.jpg)
 
 ## Install
 
@@ -49,9 +51,13 @@ If you downloaded it with your browser, use the path of that file instead.
 | Tinggi Adem (High, cool) | Laptops that get hot. High quality, limited to 60 FPS |
 | Grafis Tinggi (High) | Strong graphics cards. Highest quality |
 
+![The page to choose a graphics mode](images/graphics.png)
+
 **Flags**
 - 11 extra settings, such as textures, grass, sky, and graphics engine
 - Only uses flags that Roblox allows
+
+![The page with the flags](images/flags.png)
 
 **While you play**
 - Shows your connection in milliseconds and the country of the server
